@@ -1,8 +1,8 @@
 {
-  "domain": "my_integartion",
+  "domain": "Waarneming",
   "name": "Waarneming",
   "version": "1.0.0",
   "categories": ["diy_makers.web_data_connectors"],
-  "documentation": "https://github.com/HolyCark/kostendeler",
+  "documentation": "https://github.com/HolyCark/waarneming_integratie_ha",
   "codeowners": ["@HolyCark"]
 }
